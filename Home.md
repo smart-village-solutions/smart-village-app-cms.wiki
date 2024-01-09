@@ -1,10 +1,10 @@
-Der CMS Service greift direkt auf die GraphQL-API des Main Servers zu. Alles Lese und Schreib Operationen verlaufen direkt über die API.
+The CMS Service directly accesses the GraphQL API of the Main Server. All read and write operations are conducted directly through the API.
 
-Als Login-Daten werden die User-Accounts verwendet, die im MainServer hinterlegt sind.
+User accounts stored on the MainServer are used as login credentials.
 ![CMS Login](https://raw.githubusercontent.com/ikuseiGmbH/smart-village-app/master/wiki_src/cms-login.png)
 
-Nach dem Login werden die verfügbaren Ressourcen in der Seitenleiste angezeigt. Die Rechte, wer welche Ressourcen verwalten darf, können vom Administrator im MainAppServer verwaltete werden.
+After logging in, the available resources are displayed in the sidebar. The rights to manage which resources can be controlled by the administrator in the MainAppServer.
 ![CMS Dashboard](https://raw.githubusercontent.com/ikuseiGmbH/smart-village-app/master/wiki_src/cms-dashboard.png)
 
-Innerhalb einer Resource können nur selbst erstellte Einträge gesehen und bearbeitet werden. Wenn man sich mit dem Account eines externen Datenlieferanten anmeldet, können die Daten dieses Lieferanten eingesehen und direkt bearbeitet werden
+Within a resource, only entries created by oneself can be seen and edited. If one logs in with the account of an external data supplier, the data of that supplier can be accessed and edited directly.
 ![CMS Resource](https://raw.githubusercontent.com/ikuseiGmbH/smart-village-app/master/wiki_src/cms-resource.png)
